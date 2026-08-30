@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Brazil.FinancialMarket.B3.Files.Abstractions/Brazil.FinancialMarket.B3.Files.Abstractions.csproj" />
+    <Project Path="src/Brazil.FinancialMarket.B3.Files.Observability.Serilog/Brazil.FinancialMarket.B3.Files.Observability.Serilog.csproj" />
+    <Project Path="src/Brazil.FinancialMarket.B3.Files.Transfer.Ftp/Brazil.FinancialMarket.B3.Files.Transfer.Ftp.csproj" />
+    <Project Path="src/Brazil.FinancialMarket.B3.Files.Transfer.SshNet/Brazil.FinancialMarket.B3.Files.Transfer.SshNet.csproj" />
+    <Project Path="src/Brazil.FinancialMarket.B3.Files/Brazil.FinancialMarket.B3.Files.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Brazil.FinancialMarket.B3.Files.Observability.Serilog.Tests/Brazil.FinancialMarket.B3.Files.Observability.Serilog.Tests.csproj" />
+    <Project Path="tests/Brazil.FinancialMarket.B3.Files.Tests/Brazil.FinancialMarket.B3.Files.Tests.csproj" />
+    <Project Path="tests/Brazil.FinancialMarket.B3.Files.Transfer.Ftp.Tests/Brazil.FinancialMarket.B3.Files.Transfer.Ftp.Tests.csproj" />
+    <Project Path="tests/Brazil.FinancialMarket.B3.Files.Transfer.SshNet.Tests/Brazil.FinancialMarket.B3.Files.Transfer.SshNet.Tests.csproj" />
+  </Folder>
+</Solution>

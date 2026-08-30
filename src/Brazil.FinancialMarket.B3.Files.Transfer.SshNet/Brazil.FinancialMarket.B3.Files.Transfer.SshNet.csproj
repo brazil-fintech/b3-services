@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net10.0</TargetFrameworks>
+    <PackageId>Brazil.FinancialMarket.B3.Files.Transfer.SshNet</PackageId>
+    <RootNamespace>Brazil.FinancialMarket.B3.Files.Transfer.SshNet</RootNamespace>
+    <Description>
+      SFTP transport for Brazil.FinancialMarket.B3.Files, built on SSH.NET (Renci.SshNet). Use it for the
+      B3 partner endpoints that are served over SSH rather than plain FTP, with password or private-key
+      authentication and optional host-key pinning.
+    </Description>
+    <PackageTags>$(PackageTags);sftp;ssh;sshnet;renci;transport</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Brazil.FinancialMarket.B3.Files/Brazil.FinancialMarket.B3.Files.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SSH.NET" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>
