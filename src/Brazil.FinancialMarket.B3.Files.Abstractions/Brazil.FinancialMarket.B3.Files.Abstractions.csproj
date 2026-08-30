@@ -21,4 +21,9 @@
     <PackageReference Include="System.Threading.Tasks.Extensions" />
   </ItemGroup>
 
+  <!-- Language-feature shims for netstandard2.0; internal, so they never reach the public API. -->
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)../Shared/CompilerPolyfills.cs" Link="Internal/CompilerPolyfills.cs" />
+  </ItemGroup>
+
 </Project>
