@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net10.0</TargetFrameworks>
+    <PackageId>Brazil.FinancialMarket.B3.Files.Transfer.Ftp</PackageId>
+    <RootNamespace>Brazil.FinancialMarket.B3.Files.Transfer.Ftp</RootNamespace>
+    <Description>
+      FTP and FTPS transport for Brazil.FinancialMarket.B3.Files, built on the BCL FTP client with no
+      third-party dependencies. This is the transport that speaks to the B3/CETIP public distribution at
+      ftp-t.cetip.com.br.
+    </Description>
+    <PackageTags>$(PackageTags);ftp;ftps;transport</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Brazil.FinancialMarket.B3.Files/Brazil.FinancialMarket.B3.Files.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>

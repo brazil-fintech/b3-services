@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net10.0</TargetFrameworks>
+    <PackageId>Brazil.FinancialMarket.B3.Files.Observability.Serilog</PackageId>
+    <RootNamespace>Brazil.FinancialMarket.B3.Files.Observability.Serilog</RootNamespace>
+    <Description>
+      Serilog observability for Brazil.FinancialMarket.B3.Files. Routes the library's structured log records
+      into a Serilog pipeline, preserving message templates and their named properties.
+    </Description>
+    <PackageTags>$(PackageTags);serilog;logging;observability</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Brazil.FinancialMarket.B3.Files/Brazil.FinancialMarket.B3.Files.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Serilog" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>
