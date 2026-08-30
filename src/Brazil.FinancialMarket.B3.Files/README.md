@@ -8,6 +8,9 @@ transfer stack and the logging/metrics/tracing stack, either from the companion 
 Targets `net10.0` and `netstandard2.0`, so the same client works in an ASP.NET Core API, a worker service,
 and a .NET Framework library.
 
+> Consuming from a `netstandard2.0` project? Set `<LangVersion>latest</LangVersion>` in your csproj — that
+> target still defaults to C# 7.3, which predates `await foreach` and nullable annotations.
+
 ## Install
 
 ```shell
